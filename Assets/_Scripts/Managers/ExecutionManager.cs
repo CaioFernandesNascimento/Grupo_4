@@ -27,13 +27,11 @@ public class ExecutionManager : MonoBehaviour
 
     public void ExecuteProgram()
     {
-        golem = GameManager.Instance.GetGolem();
-        programmingPanel = GameManager.Instance.GetProgrammingPanel();
+
         if (golem == null || programmingPanel == null)
         {
             golem = GameManager.Instance.GetGolem();
             programmingPanel = GameManager.Instance.GetProgrammingPanel();
-            return;
         }
 
         List<RuneUI> runesToExecute = programmingPanel.GetProgramRunes();
