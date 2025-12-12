@@ -23,7 +23,7 @@ public class RuneUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHa
         this.runeData = data;
         if (runeData != null)
         {
-            if (nameText != null) nameText.text = runeData.runeType.ToString() + "()";
+            if (nameText != null) nameText.text = "";//runeData.runeType.ToString() + "()";
             if (runeImage != null)
             {
                 runeImage.sprite = runeData.runeSprite;
