@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Rune_Right
   m_EditorClassIdentifier: 
   runeType: 2
-  runeSprite: {fileID: 21300000, guid: 7a0568d5e3330b84687e307992be3030, type: 3}
+  runeSprite: {fileID: 6953087459809857684, guid: 29f4109a03be4bb42a3f68d3c9322678, type: 3}
